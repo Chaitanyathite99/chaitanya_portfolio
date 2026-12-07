@@ -22,3 +22,7 @@ npm install
 
 echo "project will start......."
 npm run api
+
+.......................................
+on second terminal run 
+npm start
