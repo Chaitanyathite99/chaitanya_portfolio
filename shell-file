@@ -1,0 +1,24 @@
+#!/bin/bash
+
+echo "updating your vm"
+sudo apt update
+
+echo "install node.js and npm"
+sudo apt update
+sudo apt install -y nodejs npm git
+
+echo "cloning your githubcode....."
+git clone https://github.com/Chaitanyathite99/chaitanya_portfolio.git
+
+echo "switch the directory......"
+cd chaitanya_portfolio
+
+echo "check version..."
+node --version
+npm --version
+
+echo "install numpy inyour vm"
+npm install 
+
+echo "project will start......."
+npm run api
