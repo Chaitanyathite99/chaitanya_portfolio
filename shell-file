@@ -23,6 +23,5 @@ npm install
 echo "project will start......."
 npm run api
 
-.......................................
-on second terminal run 
+echo "your project is on live api"
 npm start
